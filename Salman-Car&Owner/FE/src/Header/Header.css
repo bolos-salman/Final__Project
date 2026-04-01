@@ -1,0 +1,168 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #ffffff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 20px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.auth-buttons {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex: 0 0 auto;
+  justify-content: flex-end;
+}
+
+.logo-container {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+.logo-black {
+  color: #000000;
+  margin-right: 0.5rem;
+}
+
+.logo-yellow {
+  color: #ffc107;
+}
+
+.spacer {
+  flex: 0 0 auto;
+  width: 100px;
+}
+
+.login-btn, .signup-btn, .logout-btn, .cart-btn {
+  padding: 0.7rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.9rem;
+  transform: skewX(-15deg);
+}
+
+.login-btn span, .signup-btn span, .logout-btn span, .cart-btn span {
+  display: inline-block;
+  transform: skewX(15deg);
+}
+
+.login-btn {
+  background: transparent;
+  color: #333333;
+  border: 2px solid #ffc107;
+}
+
+.login-btn:hover {
+  background: #ffc107;
+  color: #000000;
+  transform: translateY(-2px) skewX(-15deg);
+  box-shadow: 0 5px 15px rgba(255, 193, 7, 0.3);
+}
+
+.signup-btn {
+  background: linear-gradient(135deg, #ffc107 0%, #ff9800 100%);
+  color: #1a1a1a;
+  border: none;
+}
+
+.signup-btn:hover {
+  transform: translateY(-2px) skewX(-15deg);
+  box-shadow: 0 5px 20px rgba(255, 193, 7, 0.4);
+}
+
+.logout-btn {
+  background: #dc3545;
+  color: white;
+  border: none;
+}
+
+.logout-btn:hover {
+  background: #c82333;
+  transform: translateY(-2px) skewX(-15deg);
+  box-shadow: 0 5px 15px rgba(220, 53, 69, 0.3);
+}
+
+.cart-btn {
+  background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+  color: white;
+  border: none;
+}
+
+.cart-btn:hover {
+  transform: translateY(-2px) skewX(-15deg);
+  box-shadow: 0 5px 20px rgba(40, 167, 69, 0.4);
+  background: linear-gradient(135deg, #20c997 0%, #28a745 100%);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .header {
+    padding: 1rem;
+  }
+  
+  .logo {
+    font-size: 1.5rem;
+  }
+  
+  .auth-buttons {
+    gap: 0.5rem;
+  }
+  
+  .login-btn, .signup-btn {
+    padding: 0.6rem 1.2rem;
+    font-size: 0.8rem;
+  }
+  
+  .spacer {
+    width: 50px;
+  }
+}
+
+@media (max-width: 480px) {
+  .header {
+    padding: 0.8rem 1rem;
+  }
+  
+  .logo {
+    font-size: 1.3rem;
+  }
+  
+  .auth-buttons {
+    gap: 0.5rem;
+  }
+  
+  .login-btn, .signup-btn {
+    padding: 0.5rem 1rem;
+    font-size: 0.75rem;
+  }
+  
+  .spacer {
+    width: 20px;
+  }
+}

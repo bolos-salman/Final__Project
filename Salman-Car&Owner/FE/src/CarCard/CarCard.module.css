@@ -1,0 +1,103 @@
+.carCard {
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: 1px solid #e0e0e0;
+  cursor: pointer;
+}
+
+.carCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.carImagePlaceholder {
+  height: 200px;
+  background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  overflow: hidden;
+}
+
+.carImage {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  display: block;
+}
+
+.imageText {
+  color: #6c757d;
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.carInfo {
+  padding: 1.5rem;
+}
+
+.carName {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333333;
+  margin: 0 0 0.5rem 0;
+  line-height: 1.3;
+}
+
+.carPrice {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #ffc107;
+  margin: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .carCard {
+    margin: 0 10px 20px 10px;
+  }
+  
+  .carImagePlaceholder {
+    height: 160px;
+  }
+  
+  .carInfo {
+    padding: 1rem;
+  }
+  
+  .carName {
+    font-size: 1.1rem;
+  }
+  
+  .carPrice {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .carCard {
+    margin: 0 5px 10px 5px;
+  }
+  
+  .carImagePlaceholder {
+    height: 140px;
+  }
+  
+  .carInfo {
+    padding: 0.8rem;
+  }
+  
+  .carName {
+    font-size: 1rem;
+  }
+  
+  .carPrice {
+    font-size: 1.1rem;
+  }
+}
